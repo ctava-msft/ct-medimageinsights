@@ -1,0 +1,14 @@
+azure-ai-ml
+azure-cosmos
+azure-identity
+matplotlib
+numpy
+pillow
+python-dotenv
+pydicom
+requests
+scikit-learn
+tqdm
+torch
+torchvision
+torchio
