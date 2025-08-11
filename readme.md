@@ -9,7 +9,7 @@ Embeddings models provide a robust way to capture the semantic information of im
 # MedImageInsight
 
 The specific embeddings model used in this repo. can be found here:
-![MedImageInsight](https://aka.ms/medimageinsightpaper)
+[MedImageInsight](https://arxiv.org/abs/2410.06542)
 
 Here is an example of a combined CT image used in the analysis:
 
@@ -183,7 +183,7 @@ to query files execute the following command:
 
 Here is a visual of this process:
 
-![DME Embeddings Process](dme-embeddings.png)
+![Embeddings Process](embeddings.png)
 
 ## Troubleshooting
 
